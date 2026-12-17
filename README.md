@@ -48,6 +48,31 @@ Customer-Churn-Analysis/
 │
 └── README.md
 ```
+## 📁 Project Files
+
+The following files are included in this repository:
+
+- `Churn_analyses.ipynb` – Main Jupyter Notebook containing data cleaning, analysis, and visualizations.
+- `customer_churn.db` – Customer churn database.
+- `customer_churn-Copy1.db` – Additional database copy.
+- `test_database.sqlite` – SQLite database used for SQL practice.
+- `exported_churn_data.csv` – Cleaned and exported dataset.
+- `Churn_analyses-checkpoint.ipynb` – Jupyter Notebook checkpoint file.
+- `exported_churn_data-checkpoint.csv` – CSV checkpoint file.
+- `README.md` – Project documentation.
+  ## 📁 Project Files
+
+### Important Files
+- `Churn_analyses.ipynb`
+- `customer_churn.db`
+- `test_database.sqlite`
+- `exported_churn_data.csv` (optional, but useful)
+- `README.md`
+
+### Unnecessary Files
+- `Churn_analyses-checkpoint.ipynb`
+- `exported_churn_data-checkpoint.csv`
+- `customer_churn-Copy1.db` (duplicate database copy)
 
 ## 📊 Dataset Description
 
